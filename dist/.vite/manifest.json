@@ -1,0 +1,513 @@
+{
+  "../../../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-1QO5Qgu5.js",
+    "isEntry": true,
+    "src": "../../../../../@crx/manifest"
+  },
+  "_RemoteFetch-GJ4LPR9S.js": {
+    "file": "assets/RemoteFetch-GJ4LPR9S.js"
+  },
+  "_VideoPlayer-!~{00k}~.js": {
+    "file": "assets/VideoPlayer-SRgRHeZW.css",
+    "src": "_VideoPlayer-!~{00k}~.js"
+  },
+  "_VideoPlayer-rlYZSguV.js": {
+    "css": [
+      "assets/VideoPlayer-SRgRHeZW.css"
+    ],
+    "file": "assets/VideoPlayer-rlYZSguV.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isDynamicEntry": true
+  },
+  "__plugin-vue_export-helper-x3n3nnut.js": {
+    "file": "assets/_plugin-vue_export-helper-x3n3nnut.js"
+  },
+  "_alerts-ZKfRd-FG.js": {
+    "file": "assets/alerts-ZKfRd-FG.js",
+    "imports": [
+      "_index-MEwtWqyk.js"
+    ]
+  },
+  "_app.store-dALYIFiJ.js": {
+    "file": "assets/app.store-dALYIFiJ.js",
+    "imports": [
+      "_pinia-GMTJR49X.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ]
+  },
+  "_auto-!~{00c}~.js": {
+    "file": "assets/auto-0xHh3KjV.css",
+    "src": "_auto-!~{00c}~.js"
+  },
+  "_auto-xaYoQC6I.js": {
+    "css": [
+      "assets/auto-0xHh3KjV.css"
+    ],
+    "dynamicImports": [
+      "src/addon/pages/index.vue",
+      "src/addon/pages/CameraRecorder.vue",
+      "src/addon/pages/ScreenRecorder.vue",
+      "src/addon/pages/UploadSuccess.vue",
+      "_VideoPlayer-rlYZSguV.js",
+      "src/dashboard/pages/index.vue",
+      "src/dashboard/pages/Configurations.vue",
+      "src/dashboard/pages/NewRecording.vue",
+      "src/dashboard/pages/RecordRequest.vue",
+      "src/dashboard/pages/RecordsList.vue",
+      "src/login/pages/index.vue",
+      "src/login/pages/webcam2.vue",
+      "src/popup/pages/index.vue",
+      "src/setup/pages/index.vue",
+      "src/setup/pages/install.vue",
+      "src/setup/pages/update.vue",
+      "src/upload/pages/index.vue",
+      "src/upload/pages/backUp.vue",
+      "src/upload/pages/webcam.vue"
+    ],
+    "file": "assets/auto-xaYoQC6I.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ]
+  },
+  "_index-!~{00f}~.js": {
+    "file": "assets/index-JAc99zdB.css",
+    "src": "_index-!~{00f}~.js"
+  },
+  "_index-MEwtWqyk.js": {
+    "css": [
+      "assets/index-JAc99zdB.css"
+    ],
+    "file": "assets/index-MEwtWqyk.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ]
+  },
+  "_logo-aTRP8M9F.js": {
+    "file": "assets/logo-aTRP8M9F.js"
+  },
+  "_pinia-GMTJR49X.js": {
+    "file": "assets/pinia-GMTJR49X.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ]
+  },
+  "_runtime-dom.esm-bundler-cqx55Ehb.js": {
+    "file": "assets/runtime-dom.esm-bundler-cqx55Ehb.js"
+  },
+  "index.js-loader.js": {
+    "file": "assets/index.js-loader-DJDJ6qQQ.js",
+    "src": "index.js-loader.js"
+  },
+  "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.eot": {
+    "file": "assets/materialdesignicons-webfont-kq_ClZaA.eot",
+    "src": "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.eot"
+  },
+  "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.ttf": {
+    "file": "assets/materialdesignicons-webfont-e5j8FT_3.ttf",
+    "src": "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.ttf"
+  },
+  "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.woff": {
+    "file": "assets/materialdesignicons-webfont-D15t_tsC.woff",
+    "src": "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.woff"
+  },
+  "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.woff2": {
+    "file": "assets/materialdesignicons-webfont-6eb_lmTU.woff2",
+    "src": "node_modules/.pnpm/@mdi+font@7.4.47/node_modules/@mdi/font/fonts/materialdesignicons-webfont.woff2"
+  },
+  "src/addon/index.html": {
+    "assets": [
+      "assets/materialdesignicons-webfont-kq_ClZaA.eot",
+      "assets/materialdesignicons-webfont-6eb_lmTU.woff2",
+      "assets/materialdesignicons-webfont-D15t_tsC.woff",
+      "assets/materialdesignicons-webfont-e5j8FT_3.ttf"
+    ],
+    "css": [
+      "assets/addon-YWPgCAuc.css"
+    ],
+    "dynamicImports": [
+      "src/content-script/index.js"
+    ],
+    "file": "assets/addon-oJGYCvwW.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_auto-xaYoQC6I.js",
+      "_pinia-GMTJR49X.js"
+    ],
+    "isEntry": true,
+    "src": "src/addon/index.html"
+  },
+  "src/addon/pages/CameraRecorder.vue": {
+    "css": [
+      "assets/CameraRecorder-6XjiTMyc.css"
+    ],
+    "file": "assets/CameraRecorder-7Myd7vyg.js",
+    "imports": [
+      "_VideoPlayer-rlYZSguV.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/addon/pages/CameraRecorder.vue"
+  },
+  "src/addon/pages/ScreenRecorder.vue": {
+    "css": [
+      "assets/ScreenRecorder-86zr-jQ3.css"
+    ],
+    "file": "assets/ScreenRecorder-K7foijBc.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/addon/pages/ScreenRecorder.vue"
+  },
+  "src/addon/pages/UploadSuccess.vue": {
+    "css": [
+      "assets/UploadSuccess-6s6ygqaI.css"
+    ],
+    "file": "assets/UploadSuccess-1AWlGC4T.js",
+    "imports": [
+      "_logo-aTRP8M9F.js",
+      "_alerts-ZKfRd-FG.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_index-MEwtWqyk.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/addon/pages/UploadSuccess.vue"
+  },
+  "src/addon/pages/index.vue": {
+    "css": [
+      "assets/index-3ZX2qSCT.css"
+    ],
+    "file": "assets/index-K0Eo51DR.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_logo-aTRP8M9F.js",
+      "_app.store-dALYIFiJ.js",
+      "_alerts-ZKfRd-FG.js",
+      "src/addon/pages/CameraRecorder.vue",
+      "src/addon/pages/UploadSuccess.vue",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_pinia-GMTJR49X.js",
+      "_index-MEwtWqyk.js",
+      "_VideoPlayer-rlYZSguV.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/addon/pages/index.vue"
+  },
+  "src/background/index.ts": {
+    "file": "assets/index.ts-TCqVl45_.js",
+    "isEntry": true,
+    "src": "src/background/index.ts"
+  },
+  "src/content-script/index.js": {
+    "file": "assets/index.js-ePY0PJZf.js",
+    "isDynamicEntry": true,
+    "isEntry": true,
+    "src": "src/content-script/index.js"
+  },
+  "src/dashboard/index.html": {
+    "assets": [
+      "assets/materialdesignicons-webfont-kq_ClZaA.eot",
+      "assets/materialdesignicons-webfont-6eb_lmTU.woff2",
+      "assets/materialdesignicons-webfont-D15t_tsC.woff",
+      "assets/materialdesignicons-webfont-e5j8FT_3.ttf"
+    ],
+    "css": [
+      "assets/dashboard-9-z7J8Om.css"
+    ],
+    "file": "assets/dashboard-OJEUw22Z.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_auto-xaYoQC6I.js",
+      "_index-MEwtWqyk.js",
+      "_pinia-GMTJR49X.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isEntry": true,
+    "src": "src/dashboard/index.html"
+  },
+  "src/dashboard/pages/Configurations.vue": {
+    "css": [
+      "assets/Configurations-zBTE2EDT.css"
+    ],
+    "file": "assets/Configurations-mCW0MdlK.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_app.store-dALYIFiJ.js",
+      "_alerts-ZKfRd-FG.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_pinia-GMTJR49X.js",
+      "_index-MEwtWqyk.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/dashboard/pages/Configurations.vue"
+  },
+  "src/dashboard/pages/NewRecording.vue": {
+    "css": [
+      "assets/NewRecording--zQoLA2L.css"
+    ],
+    "file": "assets/NewRecording-o8m919JZ.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_app.store-dALYIFiJ.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_pinia-GMTJR49X.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/dashboard/pages/NewRecording.vue"
+  },
+  "src/dashboard/pages/RecordRequest.vue": {
+    "css": [
+      "assets/RecordRequest-ybDPwgM_.css"
+    ],
+    "file": "assets/RecordRequest-jG1gJ_dw.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_RemoteFetch-GJ4LPR9S.js",
+      "_alerts-ZKfRd-FG.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_index-MEwtWqyk.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/dashboard/pages/RecordRequest.vue"
+  },
+  "src/dashboard/pages/RecordsList.vue": {
+    "css": [
+      "assets/RecordsList-S0rlXSJR.css"
+    ],
+    "file": "assets/RecordsList-zVLsdWqX.js",
+    "imports": [
+      "_RemoteFetch-GJ4LPR9S.js",
+      "_alerts-ZKfRd-FG.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_index-MEwtWqyk.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/dashboard/pages/RecordsList.vue"
+  },
+  "src/dashboard/pages/index.vue": {
+    "css": [
+      "assets/index-QhpvdreH.css"
+    ],
+    "file": "assets/index-Iq88kGMv.js",
+    "imports": [
+      "_logo-aTRP8M9F.js",
+      "src/dashboard/pages/Configurations.vue",
+      "src/dashboard/pages/NewRecording.vue",
+      "src/dashboard/pages/RecordRequest.vue",
+      "src/dashboard/pages/RecordsList.vue",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_app.store-dALYIFiJ.js",
+      "_pinia-GMTJR49X.js",
+      "_alerts-ZKfRd-FG.js",
+      "_index-MEwtWqyk.js",
+      "_RemoteFetch-GJ4LPR9S.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/dashboard/pages/index.vue"
+  },
+  "src/login/index.html": {
+    "assets": [
+      "assets/materialdesignicons-webfont-kq_ClZaA.eot",
+      "assets/materialdesignicons-webfont-6eb_lmTU.woff2",
+      "assets/materialdesignicons-webfont-D15t_tsC.woff",
+      "assets/materialdesignicons-webfont-e5j8FT_3.ttf"
+    ],
+    "css": [
+      "assets/login-zs5wSv-H.css"
+    ],
+    "dynamicImports": [
+      "src/content-script/index.js"
+    ],
+    "file": "assets/login-D3tjGgvN.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_auto-xaYoQC6I.js",
+      "_pinia-GMTJR49X.js"
+    ],
+    "isEntry": true,
+    "src": "src/login/index.html"
+  },
+  "src/login/pages/index.vue": {
+    "css": [
+      "assets/index-WMF8jqQs.css"
+    ],
+    "file": "assets/index-SGNkRBs3.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_logo-aTRP8M9F.js",
+      "_app.store-dALYIFiJ.js",
+      "_alerts-ZKfRd-FG.js",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_pinia-GMTJR49X.js",
+      "_index-MEwtWqyk.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/login/pages/index.vue"
+  },
+  "src/login/pages/webcam2.vue": {
+    "css": [
+      "assets/webcam2-f0mNRiTD.css"
+    ],
+    "file": "assets/webcam2-VeXuSpqg.js",
+    "imports": [
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/login/pages/webcam2.vue"
+  },
+  "src/offscreen/index.html": {
+    "file": "assets/offscreen-GQ-pIpLt.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_index-MEwtWqyk.js"
+    ],
+    "isEntry": true,
+    "src": "src/offscreen/index.html"
+  },
+  "src/popup/index.html": {
+    "assets": [
+      "assets/materialdesignicons-webfont-kq_ClZaA.eot",
+      "assets/materialdesignicons-webfont-6eb_lmTU.woff2",
+      "assets/materialdesignicons-webfont-D15t_tsC.woff",
+      "assets/materialdesignicons-webfont-e5j8FT_3.ttf"
+    ],
+    "css": [
+      "assets/popup-d2EOP48u.css"
+    ],
+    "file": "assets/popup-u6G7bZ9W.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_auto-xaYoQC6I.js",
+      "_pinia-GMTJR49X.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isEntry": true,
+    "src": "src/popup/index.html"
+  },
+  "src/popup/pages/index.vue": {
+    "css": [
+      "assets/index-EFSWmTkW.css"
+    ],
+    "file": "assets/index-7X2h6mC6.js",
+    "imports": [
+      "_logo-aTRP8M9F.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/popup/pages/index.vue"
+  },
+  "src/setup/index.html": {
+    "dynamicImports": [
+      "src/content-script/index.js"
+    ],
+    "file": "assets/setup-xvAnP9cD.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_auto-xaYoQC6I.js"
+    ],
+    "isEntry": true,
+    "src": "src/setup/index.html"
+  },
+  "src/setup/pages/index.vue": {
+    "file": "assets/index-AY8V9aam.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/setup/pages/index.vue"
+  },
+  "src/setup/pages/install.vue": {
+    "file": "assets/install-kaEUOtRx.js",
+    "imports": [
+      "_logo-aTRP8M9F.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/setup/pages/install.vue"
+  },
+  "src/setup/pages/update.vue": {
+    "css": [
+      "assets/update-qwI3AapG.css"
+    ],
+    "file": "assets/update-71zGPVjz.js",
+    "imports": [
+      "_logo-aTRP8M9F.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/setup/pages/update.vue"
+  },
+  "src/upload/index.html": {
+    "assets": [
+      "assets/materialdesignicons-webfont-kq_ClZaA.eot",
+      "assets/materialdesignicons-webfont-6eb_lmTU.woff2",
+      "assets/materialdesignicons-webfont-D15t_tsC.woff",
+      "assets/materialdesignicons-webfont-e5j8FT_3.ttf"
+    ],
+    "css": [
+      "assets/upload-VytGDx9K.css"
+    ],
+    "dynamicImports": [
+      "src/content-script/index.js"
+    ],
+    "file": "assets/upload-5QbEVscF.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_auto-xaYoQC6I.js",
+      "_pinia-GMTJR49X.js"
+    ],
+    "isEntry": true,
+    "src": "src/upload/index.html"
+  },
+  "src/upload/pages/backUp.vue": {
+    "css": [
+      "assets/backUp-vqbnCqPG.css"
+    ],
+    "file": "assets/backUp-BkaOxcyD.js",
+    "imports": [
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_runtime-dom.esm-bundler-cqx55Ehb.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/upload/pages/backUp.vue"
+  },
+  "src/upload/pages/index.vue": {
+    "css": [
+      "assets/index-ubdcDZUh.css"
+    ],
+    "file": "assets/index-x31uIJ3u.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "_logo-aTRP8M9F.js",
+      "_app.store-dALYIFiJ.js",
+      "src/upload/pages/webcam.vue",
+      "__plugin-vue_export-helper-x3n3nnut.js",
+      "_pinia-GMTJR49X.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/upload/pages/index.vue"
+  },
+  "src/upload/pages/webcam.vue": {
+    "css": [
+      "assets/webcam-15bZQtp5.css"
+    ],
+    "file": "assets/webcam-eGG1ju8i.js",
+    "imports": [
+      "_runtime-dom.esm-bundler-cqx55Ehb.js",
+      "__plugin-vue_export-helper-x3n3nnut.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "src/upload/pages/webcam.vue"
+  }
+}

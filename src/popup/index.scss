@@ -1,0 +1,38 @@
+@import '@mdi/font/css/materialdesignicons.css';
+html{
+  border:none
+}
+body {
+  width: 400px;
+  margin: 0 auto;
+  height: 400px;
+  background-color: #fff;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.my-flex-column{
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 5px;
+  width: 100%;
+}
+
+.my-flex-row{
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.my-flex-row-justify{
+  justify-content: space-evenly !important;
+}
+body {
+  // border: 1px solid rgba(0, 0, 0, 0.03125) !important;
+ // box-shadow: 0px 0.3px 0.9px rgb(0 0 0 / 10%), 0px 1.6px 3.6px rgb(0 0 0 / 10%) !important;
+}
+

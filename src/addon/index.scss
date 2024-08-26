@@ -1,0 +1,20 @@
+@import '@mdi/font/css/materialdesignicons.css';
+
+body {
+  height: 100dvh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.43;
+  letter-spacing: 0.2px;
+  color: #333;
+  background-color: #f5f5f5;
+  -webkit-font-smoothing: antialiased;
+}
+
+html{
+  background-color: #f5f5f5 !important;
+}
