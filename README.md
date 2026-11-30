@@ -1,111 +1,260 @@
-# vite-vue3-browser-extension-v3
+# Konvey Videography – Browser Screen Recorder
 
-[![build](https://github.com/mubaidr/vite-vue3-chrome-extension-v3/actions/workflows/build.yml/badge.svg)](https://github.com/mubaidr/vite-vue3-chrome-extension-v3/actions/workflows/build.yml) [![release](https://github.com/mubaidr/vite-vue3-chrome-extension-v3/actions/workflows/release.yml/badge.svg)](https://github.com/mubaidr/vite-vue3-chrome-extension-v3/actions/workflows/release.yml)
+**A Chrome extension for recording screens, creating tutorials and sharing recordings through public links.**
 
-A [Vite](https://vitejs.dev/) powered WebExtension ([Chrome](https://developer.chrome.com/docs/extensions/reference/), [FireFox](https://addons.mozilla.org/en-US/developers/), etc.) starter template based on `manifest 3`, `vue3` and `vite`.
+Konvey Videography is a browser extension designed to make screen recording, tutorial creation and video sharing easier. It allows users to capture their screens, record walkthroughs and demonstrations, and share completed recordings with clients, colleagues and other collaborators through automatically generated public links.
 
-**Please check: [vite-chrome-extension](https://github.com/mubaidr/vite-chrome-extension) for a more simpler template**
+Built with **Vue 3, TypeScript, Vite and Chrome Extension Manifest V3**, Konvey combines browser media APIs with Chrome's extension architecture to provide an integrated recording experience without requiring users to install a separate desktop recording application.
 
-## Features
+---
 
-- Vue 3 - Composition API, `Script setup` and more!
-- Vue 3 app in Content Script too (template added)
-- Vue devtools support
-- HMR for extension pages and content scripts
-- Sample `onInstall` & `onUpdate` pages
-- [`Tailwind`](https://tailwindcss.com/) css And [`daisyUI`](https://daisyui.com/)
-- Tailwindcss plugins for Typography, forms, prettier and daisy ui
-- Vue Router setup incuding `unplugin-vue-router` for automatic route registration
-- vscode recommended settings and extensions for chrome plugin development
-- Effortless communications - powered by [`webext-bridge`](https://github.com/zikaari/webext-bridge)
-- [Components auto importing](./src/components)
-- [Icons](./src/components) - Access to icons from any iconset directly
-  - By default [Material Design Icons](https://materialdesignicons.com/cdn/1.6.50-dev/) set is enabled
-- [TypeScript](https://www.typescriptlang.org/) - type safe
-- `Eslint` & `Prettier` configured for `vue`, `javascript`, `TypeScript`
-- [CRXJS Vite Plugin](https://crxjs.dev/vite-plugin) Build a Chrome Extension with Vite
-- Github build and release actions
+## Overview
 
-_Please create an issue if you feel some feature is missing or could be improved._
+Screen recordings are an effective way to explain processes, demonstrate products, provide feedback and communicate technical instructions. However, recording and sharing these demonstrations can involve switching between multiple applications and services.
 
-## Pre-packed
+Konvey brings this workflow into the browser.
 
-### Vite Plugins
+Users can initiate a screen recording, capture a tutorial or demonstration, optionally include audio and use the extension's camera functionality while recording. Once a recording is completed, it can be uploaded and shared using a public link.
 
-- [`unplugin-vue-router`](https://github.com/posva/unplugin-vue-router) - File system based route generator for Vite
-- [`unplugin-auto-import`](https://github.com/antfu/unplugin-auto-import) - Directly use `browser` and Vue Composition API without importing
-- [`unplugin-vue-components`](https://github.com/antfu/vite-plugin-components) - components auto import
-- [`unplugin-icons`](https://github.com/antfu/unplugin-icons) - icons as components
-  - [Material Design Icons](https://icon-sets.iconify.design/mdi/) - Material Design Icons
+### Key capabilities
 
-### Vue Plugins
+- **Screen recording:** Capture screen activity using the browser's screen-sharing capabilities.
+- **Tutorial creation:** Record walkthroughs, demonstrations and instructional videos.
+- **Camera integration:** Support for displaying a camera overlay while working in the browser.
+- **Audio capture:** Capture microphone audio and combine it with the recording workflow.
+- **Screenshot capture:** Capture screenshots as part of the extension's functionality.
+- **Video processing:** Use browser-native media recording capabilities to collect and process recorded media.
+- **Public sharing:** Upload recordings to the Konvey platform and share them through public links.
+- **Browser integration:** Run recording controls and supporting functionality through Chrome extension interfaces.
 
-- [Pinia](https://pinia.vuejs.org/) - Intuitive, type safe, light and flexible Store for Vue
-- [VueUse](https://github.com/antfu/vueuse) - collection of useful composition APIs
+---
 
-### Plugins
+## Screenshots and Demonstration
 
-- [Marked](https://github.com/markedjs/marked) - A markdown parser and compiler. Used for CHANGELOG.md to show in Update page
+Visual demonstrations of the extension will be added here.
 
-### UI Frameworks
+### Extension interface
 
-- [tailwindcss](https://tailwindcss.com) - A utility-first CSS framework
-- [daisyUI](https://daisyui.com/) - The most popular component library for Tailwind CSS
+![Konvey extension interface](screenshots/extension-interface.png)
 
-Tailwind css `forms` and `typography` plugins are enabled for default styling of form controls.
+### Screen recording in progress
 
-### WebExtension Libraries
+![Konvey screen recording](screenshots/screen-recording.png)
 
-- [`webext-bridge`](https://github.com/zikaari/webext-bridge) - effortlessly communication between contexts
+### Camera overlay
 
-### Coding Style
+![Konvey camera overlay](screenshots/camera-overlay.png)
 
-- Use Composition API with [`<script setup>` SFC syntax](https://github.com/vuejs/rfcs/pull/227)
-- Use Composition API with [`setup` SFC syntax](https://pinia.vuejs.org/cookbook/composables.html#Setup-Stores) in Pinia stores
+### Recording and sharing
 
-## Use the Template
+![Konvey recording sharing interface](screenshots/recording-sharing.png)
 
-### GitHub Template
+**Demo video:** [Add a link to a short demonstration video]
 
-[Create a repo from this template on GitHub](https://github.com/mubaidr/vite-vue3-chrome-extension-v3/generate).
+> Replace the example image paths with actual screenshots from the extension. Remove any sections for which screenshots are not available.
 
-### Clone to local
+---
 
-If you prefer to do it manually with the cleaner git history
+## Architecture
 
-> If you don't have pnpm installed, run: npm install -g pnpm
+Konvey uses the Chrome Extension Manifest V3 architecture, separating browser interaction, recording operations and the user interface into different execution contexts.
 
-```bash
-pnpx degit mubaidr/vite-vue3-chrome-extension-v3 my-webext
-cd my-webext
-pnpm i
+Rather than performing every operation inside the extension popup, the application uses background processing, content scripts and an offscreen document to coordinate its recording functionality.
+
+### Main components
+
+#### 1. Background service worker
+
+The background service worker coordinates extension activities and communication between different parts of the application.
+
+Its responsibilities include:
+
+- Handling extension installation and update events.
+- Managing active browser tab changes.
+- Communicating with content scripts.
+- Managing the offscreen recording document.
+- Initiating recording workflows.
+- Coordinating messages between extension components.
+- Managing relevant extension state through Chrome storage.
+
+Relevant Chrome APIs include:
+
+- `chrome.runtime`
+- `chrome.tabs`
+- `chrome.storage`
+- `chrome.scripting`
+- `chrome.offscreen`
+
+#### 2. Offscreen document
+
+One of the important architectural decisions in Konvey is the use of Chrome's Offscreen Documents API.
+
+The offscreen document provides a dedicated environment for media-related operations that should not depend on the lifetime of the popup or a visible extension page.
+
+It handles:
+
+- Screen capture requests.
+- Media stream management.
+- MediaRecorder operations.
+- Audio stream acquisition.
+- Audio stream processing and mixing.
+- Recording lifecycle management.
+- Preparing recorded media for subsequent processing and upload.
+
+The extension creates the offscreen document when recording functionality is required and communicates with it through Chrome's extension messaging APIs.
+
+#### 3. Content scripts
+
+Content scripts provide functionality that interacts with the active browser tab.
+
+They are responsible for browser-page integration, including camera overlay functionality and communication with the background service worker.
+
+The background component can inject the content script when required and send messages to control the camera interface.
+
+#### 4. Vue application interfaces
+
+The extension uses Vue 3 to provide its user-facing interfaces.
+
+Its application structure includes separate extension interfaces for functionality such as:
+
+- Popup interactions.
+- Dashboard and recording management.
+- Installation and update screens.
+- Recording-related application pages.
+- Shared components and utilities.
+
+This separation allows the different extension interfaces to operate independently while sharing application functionality.
+
+---
+
+## Technologies and Browser APIs
+
+### Core technologies
+
+| Technology | Purpose |
+|---|---|
+| JavaScript / TypeScript | Application logic and browser integration |
+| Vue 3 | User interface development |
+| Vue Composition API | Component and application logic |
+| Vite | Development and build tooling |
+| Chrome Extension Manifest V3 | Browser extension architecture |
+| Pinia | Application state management |
+| Tailwind CSS | Interface styling |
+| DaisyUI | UI components and styling utilities |
+| Vue Router | Application navigation |
+
+### Browser and media APIs
+
+| API | Usage |
+|---|---|
+| `navigator.mediaDevices.getDisplayMedia()` | Screen capture |
+| `navigator.mediaDevices.getUserMedia()` | Microphone and camera access |
+| `MediaRecorder` | Recording media streams |
+| `MediaStream` | Managing captured media tracks |
+| `AudioContext` | Audio processing and stream mixing |
+| `chrome.offscreen` | Creating and managing offscreen documents |
+| `chrome.runtime` | Extension messaging and lifecycle events |
+| `chrome.tabs` | Active tab management |
+| `chrome.scripting` | Dynamic content-script injection |
+| `chrome.storage` | Local extension state and user data |
+| Picture-in-Picture API | Supporting video presentation functionality |
+
+---
+
+## How Screen Recording Works
+
+The recording workflow combines the browser's native media capabilities with Chrome's extension architecture.
+
+The general workflow is as follows:
+
+1. The user initiates a recording through the extension interface.
+2. The background service worker receives the recording request.
+3. The extension creates or reuses its offscreen document.
+4. The offscreen document requests screen-sharing permission through `getDisplayMedia()`.
+5. Where audio recording is enabled, the extension requests microphone access through `getUserMedia()`.
+6. The captured media streams are managed and processed using the MediaStream and MediaRecorder APIs.
+7. Audio streams can be combined using the Web Audio API.
+8. MediaRecorder collects the recording data in chunks.
+9. When recording stops, the resulting media is prepared for the next stage of the recording workflow.
+10. The recording can be uploaded to the Konvey platform for sharing.
+
+Screen capture is initiated through the browser's permission-controlled media capture mechanism, allowing users to choose what they want to share.
+
+---
+
+## Recording Upload and Public Sharing
+
+Konvey connects its browser extension to the Konvey backend platform to support recording uploads and sharing.
+
+The extension uses authenticated API communication to submit recording information and media to the backend.
+
+The integration includes:
+
+- Retrieving locally stored user authentication information.
+- Preparing recording data for upload.
+- Sending video data using multipart form submissions.
+- Authenticating API requests using bearer tokens.
+- Communicating with the Konvey recording upload endpoint.
+- Making completed recordings available through the platform's sharing workflow.
+
+The recording service is responsible for making uploaded recordings accessible through their public sharing links.
+
+**Backend API:** `https://api.konvey.app`
+
+The extension and backend work together to provide a recording-to-sharing workflow without requiring users to manually manage video files and hosting.
+
+---
+
+## Project Structure
+
+The project follows a modular browser extension structure.
+
+```text
+src/
+├── background/       # Background service worker
+├── content-script/  # Browser page integration
+├── offscreen/       # Recording and media processing
+├── popup/            # Extension popup interface
+├── dashboard/        # Dashboard interface
+├── addon/            # Recording-related application interface
+├── options/          # Extension settings
+├── setup/            # Installation and update screens
+├── components/       # Shared Vue components
+├── pages/            # Shared application pages
+├── assets/           # Static assets
+└── utils/             # Shared utilities
+
+dist/                 # Production build output
 ```
 
-## Usage
+*The structure above describes the main application areas; individual files and directories may vary across project versions.*
 
-### Project Structure
+---
 
-- `src` - main source.
-  - `content-script` - scripts and components to be injected as `content_script`
-    - `iframe` content script iframe vue3 app which will be injected into page
-  - `background` - scripts for background.
-  - `popup` - popup vuejs application root
-    - `pages` - popup pages
-  - `options` - options vuejs application root
-    - `pages` - options pages
-  - `setup` - Page for Install and Update chrome extension events
-    - `pages` - pages for install and update events
-  - `offscreen` - Chrome extension offscreen pages, can be used for audio, screen recording
-  - `pages` - application pages, common to all views (About, Contact, Authentication etc)
-  - `components` - auto-imported Vue components that are shared in popup and options page.
-  - `assets` - assets used in Vue components
-- `dist` - built files, also serve stub entry for Vite on development.
+## Development and Build
 
-### Extra info
+Konvey uses Vite as its development and build tool.
 
-In [src/background/index.ts](./src/background/index.ts) you can find an example of chrome.runtime.onInstalled.addListener.
+### Prerequisites
 
-We add `?type` to the url to tell if it's update or install event. Then in [src/setup/pages/index.ts](./src/setup/pages/index.ts) we check for the `type` and show the appropriate page.
+- Node.js
+- pnpm
+- A Chromium-based browser supporting the required Manifest V3 APIs
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd YOUR_REPOSITORY_NAME
+```
+
+Install dependencies:
+
+```bash
+pnpm install
+```
 
 ### Development
 
@@ -113,17 +262,75 @@ We add `?type` to the url to tell if it's update or install event. Then in [src/
 pnpm dev
 ```
 
-Then **load extension in browser with the `dist/` folder**.
-
-### Build
-
-To build the extension, run
+### Production build
 
 ```bash
 pnpm build
 ```
 
-And then pack files under `dist`, you can upload `dist.crx` or `dist.xpi` to appropriate extension store.
+### Loading the extension locally
 
-This is KONVEY APP main chrome extension 
-        --- 26th august 2024
+1. Open Chrome.
+2. Navigate to `chrome://extensions`.
+3. Enable Developer mode.
+4. Select **Load unpacked**.
+5. Select the generated `dist` directory.
+
+---
+
+## Permissions and Privacy
+
+Konvey uses browser permissions to provide its recording and extension functionality.
+
+Depending on the functionality enabled, these include permissions for:
+
+- Accessing active browser tabs.
+- Injecting content scripts.
+- Accessing screen-sharing capabilities.
+- Accessing microphone and camera media.
+- Managing offscreen documents.
+- Storing extension state.
+- Communicating with the Konvey backend.
+
+Screen and media capture are subject to browser permission prompts and user consent.
+
+Recordings may contain sensitive information visible on the user's screen. Users should take care not to record or share confidential information unintentionally.
+
+---
+
+## Engineering Considerations
+
+Some of the interesting engineering aspects of this project include:
+
+- Working with Chrome Extension Manifest V3 and its service worker lifecycle.
+- Separating media processing from the popup interface using offscreen documents.
+- Coordinating communication between background scripts, content scripts and extension pages.
+- Managing browser media streams and their lifecycle.
+- Working with MediaRecorder and Web Audio APIs.
+- Handling asynchronous recording operations and browser permission requests.
+- Integrating browser functionality with authenticated backend services.
+- Building a multi-interface extension application using Vue 3 and TypeScript.
+
+These architectural decisions make the project a practical exploration of browser extension development and browser-native media capabilities.
+
+---
+
+## Project Status
+
+Konvey Videography was developed as a browser-based recording and sharing application.
+
+This repository contains the Chrome extension implementation. The recording upload and public sharing functionality also depends on the associated Konvey backend platform.
+
+---
+
+## Acknowledgements
+
+The project uses the Vite and Vue 3 browser extension development ecosystem, including the [vite-vue3-chrome-extension-v3](https://github.com/mubaidr/vite-vue3-chrome-extension-v3) starter template.
+
+Additional technologies and libraries are credited to their respective authors and maintainers.
+
+---
+
+**Konvey Videography**  
+*Record. Explain. Share.*
+
